@@ -1,0 +1,304 @@
+@font-face {
+  font-family: "American Captain";
+  src: url("../fonts/American Captain.ttf");
+}
+header h1 {
+  font-family: "American Captain", sans-serif;
+}
+main {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+body {
+  font-family: Arial;
+  width: 100%;
+  /* removing border from body */
+  /* border-color: 2px solid steelblue; */
+  /* box-shadow: 0px 0px 10px black; */
+  margin: 0;
+  padding: 0;
+  /* border: 2px solid steelblue; */
+  font-size: calc(90% + 0.3vw);
+  line-height: 1.5;
+}
+
+a {
+  font-weight: bold;
+}
+
+header {
+  background-image: linear-gradient(to bottom, white, lightsteelblue);
+  border-bottom: solid steelblue;
+  border-top: solid steelblue;
+}
+
+header h1 {
+  font-size: 2em;
+  width: 100%;
+}
+
+header h2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  font-size: 2vw;
+  color: steelblue;
+  font-style: italic;
+}
+
+header h3 {
+  font-size: calc(90% + 0.3vw);
+}
+
+header img {
+  float: left;
+  margin-right: 20px;
+  width: 20%;
+  max-width: 120px;
+  min-width: 100px;
+}
+section {
+  padding: 10px;
+  box-sizing: border-box;
+  line-height: 1.5;
+}
+section h2 {
+  color: maroon;
+}
+section a:link,
+section a:visited {
+  color: maroon;
+}
+
+section a:hover,
+section a:focus {
+  color: steelblue;
+}
+section figure {
+  float: left;
+  margin: 0 1em 1em 0;
+}
+section figure img {
+  width: 100%;
+  max-width: 225px;
+}
+section figcaption {
+  font-size: 0.9em;
+  font-weight: bold;
+}
+aside {
+  border: 2px solid steelblue;
+  border-radius: 10px;
+  height: fit-content;
+  padding: 10px;
+  box-sizing: border-box;
+}
+aside h2 {
+  color: maroon;
+}
+
+aside ul {
+  line-height: 1.5;
+}
+
+aside a:link,
+aside a:visited {
+  color: steelblue;
+}
+
+aside a:hover,
+aside a:focus {
+  color: maroon;
+}
+aside li {
+  display: grid;
+  grid-template-columns: 30px 1fr;
+  align-items: center;
+  margin-bottom: 0.75em;
+}
+aside li img {
+  width: 30px;
+  margin-right: 0.5em;
+}
+.menu {
+  display: grid;
+  grid-template-columns: 1fr;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  position: relative;
+}
+
+.menu a {
+  display: block;
+  padding: 0.5em 1em;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu .submenu {
+  display: none;
+  grid-template-columns: 1fr;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: steelblue;
+}
+
+.menu li:hover > .submenu {
+  display: grid;
+}
+
+.menu a.current {
+  border: 2px solid white;
+  border-radius: 5px;
+}
+
+nav {
+  background-color: steelblue;
+}
+
+footer {
+  font-size: 0.8em;
+  text-align: center;
+  background-color: steelblue;
+  color: white;
+}
+@media (min-width: 768px) {
+  main {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+@media (min-width: 1024px) {
+  .menu {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .menu .submenu {
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 100%;
+    z-index: 1;
+  }
+
+  .menu li:hover > .submenu {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}
+.menu > li:has(.submenu) > a::after {
+  content: "\25B6";
+  font-size: 0.7em;
+}
+
+/* Meal Plan Form */
+
+fieldset {
+  margin-bottom: 15px;
+  padding: 10px;
+}
+
+legend {
+  font-weight: bold;
+}
+
+label {
+  display: block;
+  margin: 8px 0;
+}
+
+input,
+select,
+textarea {
+  margin-bottom: 8px;
+}
+
+/* Button base class */
+
+.button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+}
+
+/* Submit button */
+
+.submit-button {
+  background-color: #2879a8;
+}
+
+/* Reset button */
+
+.reset-button {
+  background-color: #a00000;
+}
+
+/* Button hover */
+
+.button:hover {
+  background-color: #555;
+}
+
+/* Meal Plan Form */
+
+/* Make fieldset headings maroon */
+legend {
+  color: maroon;
+  font-weight: bold;
+}
+
+/* Make required asterisks red */
+label {
+  color: black;
+}
+
+/* Put form boxes to the right of labels */
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  display: inline-block;
+  margin-left: 10px;
+  margin-bottom: 8px;
+}
+
+/* Keep radio buttons and checkboxes next to their text */
+input[type="radio"],
+input[type="checkbox"] {
+  display: inline-block;
+  margin-right: 5px;
+}
+
+/* Color the buttons */
+.button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+}
+
+.submit-button {
+  background-color: #2879a8;
+}
+
+.reset-button {
+  background-color: #a00000;
+}
+
+.button:hover {
+  background-color: #555;
+}
+.required {
+  color: red;
+}
+video {
+  width: 100%;
+}
